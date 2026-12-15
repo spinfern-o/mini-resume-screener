@@ -1,0 +1,10 @@
+# Tripwire. $HOME is NOT a git repo and must never become one again.
+# The three-statement-dcf repo now lives in ~/projects/three-statement-dcf.
+#
+# If some tool ever runs `git init` here, this file makes the default
+# `git add -A` a no-op instead of publishing ~/.ssh, ~/.claude.json,
+# browser profiles and every stored token.
+*
+!.gitignore
+.vercel
+.env*

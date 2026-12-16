@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@boundaryml/baml": "^0.226.3"
+  },
+  "allowScripts": {
+    "@scarf/scarf": false
+  }
+}
